@@ -1,0 +1,82 @@
+[
+ {
+  "Index": "1",
+  "RawText": "리뷰 1",
+  "Source": "쇼핑몰",
+  "Domain": "화장품",
+  "MainCategory": "헤어/바디케어",
+  "ProductName": "OO 바** 크림 250ml 1개 ",
+  "Aspects": [
+   {
+    "Aspect": "향/냄새",
+    "SentimentText": "x",
+    "SentimentPolarity": "1"
+   }
+  ]
+ },
+ {
+  "Index": "2",
+  "RawText": "리뷰 2",
+  "Source": "SNS",
+  "Domain": "화장품",
+  "MainCategory": "남성화장품",
+  "ProductName": "OO 쿨 워터 맨 EDT 125ml",
+  "Aspects": [
+   {
+    "Aspect": "보습력/수분감/쿨링감",
+    "SentimentText": "x",
+    "SentimentPolarity": "1"
+   },
+   {
+    "Aspect": "향",
+    "SentimentText": "x",
+    "SentimentPolarity": "1"
+   }
+  ]
+ },
+ {
+  "Index": "3",
+  "RawText": "리뷰 3",
+  "Source": "쇼핑몰",
+  "Domain": "화장품",
+  "MainCategory": "메이크업/뷰티소품",
+  "ProductName": "OO 후** 립케어 4.8g 1개",
+  "Aspects": [
+   {
+    "Aspect": "보습력/수분감/쿨링감",
+    "SentimentText": "x",
+    "SentimentPolarity": "1"
+   },
+   {
+    "Aspect": "탄력",
+    "SentimentText": "x",
+    "SentimentPolarity": "1"
+   }
+  ]
+ },
+ {
+  "Index": "4",
+  "RawText": "리뷰 4",
+  "Source": "쇼핑몰",
+  "Domain": "화장품",
+  "MainCategory": "스킨케어",
+  "ProductName": "OO 온** 포 맨 올인원 에센스",
+  "Aspects": [
+   {
+    "Aspect": "제형",
+    "SentimentText": "x",
+    "SentimentPolarity": "1"
+   },
+   {
+    "Aspect": "제형",
+    "SentimentText": "x",
+    "SentimentPolarity": "-1"
+   },
+   {
+    "Aspect": "가격",
+    "SentimentText": "x",
+    "SentimentPolarity": "-1"
+   }
+  ]
+ }
+]

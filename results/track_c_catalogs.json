@@ -1,0 +1,7868 @@
+{
+ "gold": {
+  "OO 그** 선 플러스 50ml 1개": {
+   "bundle_composition": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 30,
+    "negative": 3,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 3,
+    "negative": 24,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 46,
+    "negative": 4,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 29,
+    "negative": 5,
+    "neutral": 4
+   },
+   "adherence": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 6,
+    "negative": 4,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 41,
+    "negative": 2,
+    "neutral": 2
+   },
+   "moisture": {
+    "positive": 21,
+    "negative": 12,
+    "neutral": 1
+   },
+   "skin_type_fit": {
+    "positive": 11,
+    "negative": 4,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 39,
+    "negative": 8,
+    "neutral": 3
+   },
+   "scent": {
+    "positive": 7,
+    "negative": 12,
+    "neutral": 4
+   },
+   "expiration": {
+    "positive": 6,
+    "negative": 14,
+    "neutral": 1
+   },
+   "ingredients": {
+    "positive": 12,
+    "negative": 1,
+    "neutral": 3
+   },
+   "glow_skin_tone": {
+    "positive": 9,
+    "negative": 2,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 3,
+    "negative": 7,
+    "neutral": 2
+   },
+   "texture_feel": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 데일리 바디로션 450ml 2개": {
+   "spreadability": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 26,
+    "negative": 4,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 9,
+    "negative": 4,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 3,
+    "negative": 3,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 11,
+    "negative": 10,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 9,
+    "negative": 4,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 13,
+    "negative": 2,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 1
+   },
+   "formulation": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 0,
+    "negative": 0,
+    "neutral": 1
+   }
+  },
+  "OO 딥 클린 클렌저 175g 1개": {
+   "price": {
+    "positive": 12,
+    "negative": 6,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 50,
+    "negative": 9,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 21,
+    "negative": 1,
+    "neutral": 2
+   },
+   "convenience": {
+    "positive": 12,
+    "negative": 1,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 74,
+    "negative": 4,
+    "neutral": 4
+   },
+   "irritation": {
+    "positive": 55,
+    "negative": 2,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 16,
+    "negative": 0,
+    "neutral": 7
+   },
+   "scent": {
+    "positive": 16,
+    "negative": 6,
+    "neutral": 1
+   },
+   "texture_feel": {
+    "positive": 16,
+    "negative": 0,
+    "neutral": 1
+   },
+   "glow_skin_tone": {
+    "positive": 13,
+    "negative": 0,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 1
+   },
+   "skin_type_fit": {
+    "positive": 12,
+    "negative": 2,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 5,
+    "negative": 7,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 3,
+    "negative": 4,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 3,
+    "neutral": 0
+   }
+  },
+  "OO 맨 쿨** 쉐이빙젤 200ml 1개": {
+   "quality": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 8,
+    "negative": 0,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 5,
+    "negative": 2,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 1
+   }
+  },
+  "OO 맨** 케어 4.8g 1개": {
+   "expiration": {
+    "positive": 0,
+    "negative": 5,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 15,
+    "negative": 6,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 10,
+    "negative": 8,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 11,
+    "negative": 8,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 13,
+    "negative": 3,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 23,
+    "negative": 16,
+    "neutral": 2
+   },
+   "spreadability": {
+    "positive": 8,
+    "negative": 3,
+    "neutral": 1
+   },
+   "volume": {
+    "positive": 4,
+    "negative": 3,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 0,
+    "negative": 5,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 15,
+    "negative": 12,
+    "neutral": 1
+   },
+   "longevity": {
+    "positive": 5,
+    "negative": 6,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 0,
+    "negative": 0,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 2,
+    "negative": 3,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 멀티 선크림 70ml 1개": {
+   "formulation": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 3
+   },
+   "absorption": {
+    "positive": 25,
+    "negative": 7,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 36,
+    "negative": 1,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 11,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 8,
+    "negative": 5,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 6,
+    "negative": 2,
+    "neutral": 1
+   },
+   "efficacy": {
+    "positive": 11,
+    "negative": 3,
+    "neutral": 4
+   },
+   "scent": {
+    "positive": 5,
+    "negative": 14,
+    "neutral": 2
+   },
+   "spreadability": {
+    "positive": 17,
+    "negative": 0,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 멘** 포밍워시 200ml 2개": {
+   "convenience": {
+    "positive": 57,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 54,
+    "negative": 31,
+    "neutral": 2
+   },
+   "price": {
+    "positive": 53,
+    "negative": 29,
+    "neutral": 1
+   },
+   "efficacy": {
+    "positive": 128,
+    "negative": 14,
+    "neutral": 13
+   },
+   "bundle_composition": {
+    "positive": 13,
+    "negative": 4,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 49,
+    "negative": 23,
+    "neutral": 2
+   },
+   "skin_type_fit": {
+    "positive": 12,
+    "negative": 3,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 74,
+    "negative": 5,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 17,
+    "negative": 0,
+    "neutral": 1
+   },
+   "volume": {
+    "positive": 13,
+    "negative": 32,
+    "neutral": 1
+   },
+   "formulation": {
+    "positive": 37,
+    "negative": 2,
+    "neutral": 13
+   },
+   "packaging": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 2
+   },
+   "quality": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 15,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 10,
+    "negative": 3,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 벨** 립틴트 4g 1개": {
+   "color_payoff": {
+    "positive": 53,
+    "negative": 14,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 20,
+    "negative": 4,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 60,
+    "negative": 14,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 8,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 52,
+    "negative": 8,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 27,
+    "negative": 28,
+    "neutral": 4
+   },
+   "adherence": {
+    "positive": 5,
+    "negative": 13,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 12,
+    "negative": 5,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 4,
+    "negative": 2,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 11,
+    "negative": 1,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 7,
+    "negative": 3,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 3,
+    "negative": 3,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 5,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 13,
+    "negative": 4,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 브라이트닝 업 선 플러스 50ml 1개": {
+   "volume": {
+    "positive": 2,
+    "negative": 13,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 12,
+    "negative": 3,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 60,
+    "negative": 3,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 30,
+    "negative": 5,
+    "neutral": 10
+   },
+   "irritation": {
+    "positive": 20,
+    "negative": 2,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 48,
+    "negative": 3,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 39,
+    "negative": 4,
+    "neutral": 1
+   },
+   "texture_feel": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 1
+   },
+   "convenience": {
+    "positive": 9,
+    "negative": 2,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 14,
+    "negative": 10,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 20,
+    "negative": 6,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 5,
+    "negative": 5,
+    "neutral": 2
+   },
+   "expiration": {
+    "positive": 9,
+    "negative": 4,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 1,
+    "negative": 11,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 2
+   },
+   "color": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 2
+   },
+   "ingredients": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 0,
+    "negative": 4,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 뿌** 옴므 익스트림 EDT 100ml": {
+   "scent": {
+    "positive": 10,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 샤** 섀도우 스틱 1.4g 1개": {
+   "color_payoff": {
+    "positive": 1,
+    "negative": 10,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 3,
+    "negative": 7,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 9,
+    "negative": 10,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 3,
+    "negative": 3,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 6,
+    "negative": 8,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 3,
+    "negative": 3,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 0,
+    "negative": 5,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 선 메이트 70ml 1개": {
+   "bundle_composition": {
+    "positive": 3,
+    "negative": 8,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 7,
+    "negative": 2,
+    "neutral": 1
+   },
+   "scent": {
+    "positive": 6,
+    "negative": 5,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 13,
+    "negative": 2,
+    "neutral": 6
+   },
+   "price": {
+    "positive": 8,
+    "negative": 5,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 21,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 19,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 1
+   },
+   "volume": {
+    "positive": 4,
+    "negative": 5,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 1
+   },
+   "glow_skin_tone": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 세** 모이스춰라이징 크림 구형 550g 1개": {
+   "moisture": {
+    "positive": 39,
+    "negative": 9,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 13,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 2,
+    "negative": 6,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 14,
+    "negative": 4,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 12,
+    "negative": 7,
+    "neutral": 1
+   },
+   "formulation": {
+    "positive": 3,
+    "negative": 4,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 21,
+    "negative": 5,
+    "neutral": 3
+   },
+   "irritation": {
+    "positive": 8,
+    "negative": 1,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 12,
+    "negative": 16,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 19,
+    "negative": 4,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 11,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 속** 틴트 1.6g 1개": {
+   "color_payoff": {
+    "positive": 18,
+    "negative": 9,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 11,
+    "negative": 9,
+    "neutral": 4
+   },
+   "quality": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 10,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 4,
+    "negative": 6,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 17,
+    "negative": 7,
+    "neutral": 1
+   },
+   "design": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 7,
+    "negative": 2,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 9,
+    "negative": 2,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 1
+   },
+   "efficacy": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 0,
+    "negative": 0,
+    "neutral": 2
+   },
+   "moisture": {
+    "positive": 3,
+    "negative": 4,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 9,
+    "negative": 2,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 순** 클렌징오일 200ml 1개": {
+   "efficacy": {
+    "positive": 11,
+    "negative": 0,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 1
+   },
+   "glow_skin_tone": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 11,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 1
+   },
+   "scent": {
+    "positive": 2,
+    "negative": 4,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 1,
+    "negative": 5,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 스** 쉐이브 폼 245g 1개": {
+   "texture_feel": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 17,
+    "negative": 9,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 27,
+    "negative": 5,
+    "neutral": 1
+   },
+   "volume": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 10,
+    "negative": 6,
+    "neutral": 1
+   },
+   "adherence": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 17,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 19,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 19,
+    "negative": 3,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 시** 퍼펙트 휩 150ml 4개": {
+   "formulation": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 15,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 12,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 3,
+    "negative": 9,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 13,
+    "negative": 1,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 16,
+    "negative": 2,
+    "neutral": 1
+   },
+   "bundle_composition": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 4,
+    "negative": 2,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 7,
+    "negative": 3,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 아** 맨 올인원 120ml 1개": {
+   "skin_type_fit": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 8,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 8,
+    "negative": 1,
+    "neutral": 1
+   },
+   "bundle_composition": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 8,
+    "negative": 1,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 1
+   },
+   "spreadability": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 아** 모이스춰라이저 400ml 1개": {
+   "moisture": {
+    "positive": 19,
+    "negative": 10,
+    "neutral": 3
+   },
+   "absorption": {
+    "positive": 12,
+    "negative": 13,
+    "neutral": 3
+   },
+   "scent": {
+    "positive": 11,
+    "negative": 11,
+    "neutral": 3
+   },
+   "price": {
+    "positive": 15,
+    "negative": 7,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 9,
+    "negative": 2,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 6,
+    "negative": 2,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 6,
+    "negative": 2,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 2,
+    "negative": 3,
+    "neutral": 2
+   },
+   "efficacy": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 1
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 아** 폼 핸드솝 파우더향 4500ml 1개": {
+   "price": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   },
+   "lather": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 에** 슈퍼 롱래쉬 6ml 1개": {
+   "convenience": {
+    "positive": 1,
+    "negative": 9,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 6,
+    "negative": 30,
+    "neutral": 6
+   },
+   "longevity": {
+    "positive": 8,
+    "negative": 11,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 0,
+    "negative": 3,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 4,
+    "negative": 18,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 17,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 3,
+    "negative": 6,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 0,
+    "negative": 3,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 1
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 옴므 아** 올인원 200ml 1개": {
+   "price": {
+    "positive": 1,
+    "negative": 6,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 질** 쉐이빙폼 175g 1개": {
+   "efficacy": {
+    "positive": 30,
+    "negative": 4,
+    "neutral": 1
+   },
+   "formulation": {
+    "positive": 17,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 7,
+    "negative": 10,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 46,
+    "negative": 4,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 9,
+    "negative": 3,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 8,
+    "negative": 7,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 7,
+    "negative": 5,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 3,
+    "negative": 3,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 1
+   },
+   "quality": {
+    "positive": 8,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 코** 옴므 스킨 140ml": {
+   "price": {
+    "positive": 11,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 1
+   },
+   "absorption": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 9,
+    "negative": 2,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 4,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 0,
+    "negative": 4,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 4,
+    "negative": 2,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 0,
+    "negative": 3,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 1
+   },
+   "longevity": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 클** 클렌징젤 400ml 1개": {
+   "skin_type_fit": {
+    "positive": 9,
+    "negative": 2,
+    "neutral": 2
+   },
+   "moisture": {
+    "positive": 29,
+    "negative": 1,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 44,
+    "negative": 10,
+    "neutral": 3
+   },
+   "scent": {
+    "positive": 15,
+    "negative": 12,
+    "neutral": 2
+   },
+   "irritation": {
+    "positive": 48,
+    "negative": 0,
+    "neutral": 1
+   },
+   "glow_skin_tone": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 19,
+    "negative": 10,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 16,
+    "negative": 1,
+    "neutral": 1
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 1
+   },
+   "volume": {
+    "positive": 18,
+    "negative": 1,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 4
+   },
+   "color": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 8,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 4
+   },
+   "expiration": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 클렌징 폼 150ml 1개": {
+   "irritation": {
+    "positive": 16,
+    "negative": 0,
+    "neutral": 1
+   },
+   "ingredients": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 3
+   },
+   "moisture": {
+    "positive": 23,
+    "negative": 3,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 29,
+    "negative": 2,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 6,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 15,
+    "negative": 8,
+    "neutral": 1
+   },
+   "convenience": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 8,
+    "negative": 1,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 0,
+    "negative": 3,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 2
+   },
+   "color": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 3
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   }
+  },
+  "OO 프** 아이팔레트 6g 1개": {
+   "color": {
+    "positive": 24,
+    "negative": 51,
+    "neutral": 1
+   },
+   "adherence": {
+    "positive": 8,
+    "negative": 28,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 9,
+    "negative": 12,
+    "neutral": 0
+   },
+   "color_payoff": {
+    "positive": 14,
+    "negative": 35,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 0,
+    "negative": 3,
+    "neutral": 2
+   },
+   "longevity": {
+    "positive": 12,
+    "negative": 7,
+    "neutral": 2
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 3,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 3,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 13,
+    "negative": 2,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 8,
+    "negative": 4,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 0,
+    "negative": 4,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 1,
+    "negative": 6,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 7,
+    "negative": 21,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 2,
+    "negative": 5,
+    "neutral": 1
+   },
+   "design": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 한** 립밤 4g 1개": {
+   "spreadability": {
+    "positive": 21,
+    "negative": 11,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 17,
+    "negative": 18,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 23,
+    "negative": 32,
+    "neutral": 2
+   },
+   "convenience": {
+    "positive": 7,
+    "negative": 3,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 11,
+    "negative": 12,
+    "neutral": 2
+   },
+   "color_payoff": {
+    "positive": 20,
+    "negative": 9,
+    "neutral": 2
+   },
+   "longevity": {
+    "positive": 4,
+    "negative": 10,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 2,
+    "negative": 5,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 12,
+    "negative": 16,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 4,
+    "negative": 3,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 7,
+    "negative": 5,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 4,
+    "negative": 2,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 5,
+    "negative": 6,
+    "neutral": 1
+   },
+   "bundle_composition": {
+    "positive": 4,
+    "negative": 6,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 2
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 헤** 옴므 플루이드 110ml 1개": {
+   "scent": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 후** 립케어 4.8g 1개": {
+   "price": {
+    "positive": 21,
+    "negative": 12,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 48,
+    "negative": 43,
+    "neutral": 0
+   },
+   "color_payoff": {
+    "positive": 44,
+    "negative": 31,
+    "neutral": 2
+   },
+   "convenience": {
+    "positive": 26,
+    "negative": 14,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 26,
+    "negative": 14,
+    "neutral": 3
+   },
+   "moisture": {
+    "positive": 53,
+    "negative": 42,
+    "neutral": 4
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 6,
+    "negative": 4,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 4,
+    "negative": 7,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 17,
+    "negative": 6,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 29,
+    "negative": 10,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 12,
+    "negative": 30,
+    "neutral": 1
+   },
+   "spreadability": {
+    "positive": 30,
+    "negative": 11,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 10,
+    "negative": 5,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 1,
+    "negative": 9,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 0,
+    "negative": 0,
+    "neutral": 1
+   },
+   "design": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   }
+  }
+ },
+ "per_review": {
+  "OO 그** 선 플러스 50ml 1개": {
+   "bundle_composition": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 33,
+    "negative": 6,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 3,
+    "negative": 26,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 50,
+    "negative": 2,
+    "neutral": 1
+   },
+   "convenience": {
+    "positive": 16,
+    "negative": 2,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 10,
+    "negative": 2,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 12,
+    "negative": 5,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 44,
+    "negative": 1,
+    "neutral": 2
+   },
+   "skin_type_fit": {
+    "positive": 19,
+    "negative": 3,
+    "neutral": 2
+   },
+   "efficacy": {
+    "positive": 16,
+    "negative": 2,
+    "neutral": 5
+   },
+   "color": {
+    "positive": 1,
+    "negative": 3,
+    "neutral": 2
+   },
+   "formulation": {
+    "positive": 19,
+    "negative": 11,
+    "neutral": 3
+   },
+   "moisture": {
+    "positive": 13,
+    "negative": 10,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 37,
+    "negative": 8,
+    "neutral": 3
+   },
+   "scent": {
+    "positive": 6,
+    "negative": 11,
+    "neutral": 6
+   },
+   "expiration": {
+    "positive": 6,
+    "negative": 11,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 2,
+    "negative": 5,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 7,
+    "negative": 4,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 13,
+    "negative": 1,
+    "neutral": 1
+   },
+   "design": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 데일리 바디로션 450ml 2개": {
+   "spreadability": {
+    "positive": 8,
+    "negative": 1,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 29,
+    "negative": 6,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 10,
+    "negative": 4,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 3,
+    "negative": 3,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 12,
+    "negative": 12,
+    "neutral": 1
+   },
+   "texture_feel": {
+    "positive": 11,
+    "negative": 2,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 4
+   },
+   "longevity": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 4,
+    "negative": 2,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 4,
+    "negative": 2,
+    "neutral": 1
+   },
+   "glow_skin_tone": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 1
+   },
+   "formulation": {
+    "positive": 0,
+    "negative": 0,
+    "neutral": 1
+   }
+  },
+  "OO 딥 클린 클렌저 175g 1개": {
+   "skin_type_fit": {
+    "positive": 41,
+    "negative": 1,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 12,
+    "negative": 8,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 8,
+    "negative": 2,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 20,
+    "negative": 1,
+    "neutral": 4
+   },
+   "texture_feel": {
+    "positive": 44,
+    "negative": 4,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 40,
+    "negative": 8,
+    "neutral": 1
+   },
+   "cleansing_power": {
+    "positive": 78,
+    "negative": 5,
+    "neutral": 2
+   },
+   "efficacy": {
+    "positive": 54,
+    "negative": 1,
+    "neutral": 6
+   },
+   "convenience": {
+    "positive": 19,
+    "negative": 2,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 61,
+    "negative": 2,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 15,
+    "negative": 6,
+    "neutral": 1
+   },
+   "lather": {
+    "positive": 38,
+    "negative": 1,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 10,
+    "negative": 0,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 1
+   },
+   "volume": {
+    "positive": 9,
+    "negative": 7,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 3,
+    "negative": 4,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 3,
+    "neutral": 0
+   }
+  },
+  "OO 맨 쿨** 쉐이빙젤 200ml 1개": {
+   "quality": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "lather": {
+    "positive": 4,
+    "negative": 3,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 3,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 2
+   },
+   "adherence": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 1
+   }
+  },
+  "OO 맨** 케어 4.8g 1개": {
+   "expiration": {
+    "positive": 0,
+    "negative": 5,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 12,
+    "negative": 7,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 1,
+    "negative": 7,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 12,
+    "negative": 9,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 13,
+    "negative": 3,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 26,
+    "negative": 17,
+    "neutral": 2
+   },
+   "convenience": {
+    "positive": 11,
+    "negative": 5,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 5,
+    "negative": 3,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 0,
+    "negative": 5,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 13,
+    "negative": 12,
+    "neutral": 3
+   },
+   "glow_skin_tone": {
+    "positive": 3,
+    "negative": 3,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 5,
+    "negative": 3,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 6,
+    "negative": 4,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "color_payoff": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 1
+   },
+   "design": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 4
+   },
+   "packaging": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 멀티 선크림 70ml 1개": {
+   "formulation": {
+    "positive": 12,
+    "negative": 3,
+    "neutral": 2
+   },
+   "absorption": {
+    "positive": 8,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 38,
+    "negative": 1,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 16,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 9,
+    "negative": 4,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 19,
+    "negative": 3,
+    "neutral": 3
+   },
+   "adherence": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 10,
+    "negative": 2,
+    "neutral": 7
+   },
+   "scent": {
+    "positive": 4,
+    "negative": 14,
+    "neutral": 3
+   },
+   "spreadability": {
+    "positive": 20,
+    "negative": 1,
+    "neutral": 1
+   },
+   "color": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 1
+   },
+   "glow_skin_tone": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 3,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 1
+   },
+   "quality": {
+    "positive": 6,
+    "negative": 2,
+    "neutral": 0
+   },
+   "color_payoff": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 멘** 포밍워시 200ml 2개": {
+   "convenience": {
+    "positive": 69,
+    "negative": 3,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 76,
+    "negative": 18,
+    "neutral": 34
+   },
+   "cleansing_power": {
+    "positive": 110,
+    "negative": 7,
+    "neutral": 7
+   },
+   "scent": {
+    "positive": 53,
+    "negative": 29,
+    "neutral": 7
+   },
+   "price": {
+    "positive": 59,
+    "negative": 34,
+    "neutral": 3
+   },
+   "lather": {
+    "positive": 81,
+    "negative": 0,
+    "neutral": 6
+   },
+   "bundle_composition": {
+    "positive": 16,
+    "negative": 4,
+    "neutral": 2
+   },
+   "skin_type_fit": {
+    "positive": 64,
+    "negative": 8,
+    "neutral": 7
+   },
+   "moisture": {
+    "positive": 34,
+    "negative": 23,
+    "neutral": 3
+   },
+   "texture_feel": {
+    "positive": 48,
+    "negative": 9,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 79,
+    "negative": 4,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 15,
+    "negative": 33,
+    "neutral": 2
+   },
+   "formulation": {
+    "positive": 45,
+    "negative": 2,
+    "neutral": 2
+   },
+   "packaging": {
+    "positive": 9,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 1
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 14,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 벨** 립틴트 4g 1개": {
+   "color_payoff": {
+    "positive": 54,
+    "negative": 15,
+    "neutral": 2
+   },
+   "color": {
+    "positive": 73,
+    "negative": 15,
+    "neutral": 2
+   },
+   "texture_feel": {
+    "positive": 26,
+    "negative": 4,
+    "neutral": 2
+   },
+   "convenience": {
+    "positive": 16,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 6,
+    "negative": 4,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 54,
+    "negative": 7,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 29,
+    "negative": 29,
+    "neutral": 5
+   },
+   "adherence": {
+    "positive": 5,
+    "negative": 13,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 9,
+    "negative": 2,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 13,
+    "negative": 5,
+    "neutral": 1
+   },
+   "glow_skin_tone": {
+    "positive": 11,
+    "negative": 0,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 9,
+    "negative": 5,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 9,
+    "negative": 3,
+    "neutral": 2
+   },
+   "scent": {
+    "positive": 3,
+    "negative": 4,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 5,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 브라이트닝 업 선 플러스 50ml 1개": {
+   "price": {
+    "positive": 20,
+    "negative": 8,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 14,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 48,
+    "negative": 6,
+    "neutral": 4
+   },
+   "skin_type_fit": {
+    "positive": 22,
+    "negative": 4,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 23,
+    "negative": 3,
+    "neutral": 6
+   },
+   "glow_skin_tone": {
+    "positive": 57,
+    "negative": 8,
+    "neutral": 2
+   },
+   "irritation": {
+    "positive": 21,
+    "negative": 2,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 44,
+    "negative": 3,
+    "neutral": 2
+   },
+   "convenience": {
+    "positive": 30,
+    "negative": 3,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 13,
+    "negative": 8,
+    "neutral": 2
+   },
+   "bundle_composition": {
+    "positive": 5,
+    "negative": 3,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 9,
+    "negative": 3,
+    "neutral": 1
+   },
+   "quality": {
+    "positive": 13,
+    "negative": 2,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 1,
+    "negative": 11,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 19,
+    "negative": 1,
+    "neutral": 2
+   },
+   "color": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 1
+   },
+   "adherence": {
+    "positive": 7,
+    "negative": 4,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   },
+   "color_payoff": {
+    "positive": 1,
+    "negative": 3,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 뿌** 옴므 익스트림 EDT 100ml": {
+   "scent": {
+    "positive": 10,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 1
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 1
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 샤** 섀도우 스틱 1.4g 1개": {
+   "color_payoff": {
+    "positive": 2,
+    "negative": 12,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 6,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 10,
+    "negative": 10,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 3,
+    "negative": 4,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 7,
+    "negative": 7,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 5,
+    "negative": 3,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 0,
+    "negative": 5,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 선 메이트 70ml 1개": {
+   "bundle_composition": {
+    "positive": 4,
+    "negative": 6,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 8,
+    "negative": 0,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 9,
+    "negative": 1,
+    "neutral": 1
+   },
+   "scent": {
+    "positive": 6,
+    "negative": 5,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 8,
+    "negative": 5,
+    "neutral": 1
+   },
+   "longevity": {
+    "positive": 10,
+    "negative": 0,
+    "neutral": 1
+   },
+   "spreadability": {
+    "positive": 23,
+    "negative": 0,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 16,
+    "negative": 0,
+    "neutral": 4
+   },
+   "texture_feel": {
+    "positive": 15,
+    "negative": 2,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 4,
+    "negative": 7,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 0,
+    "negative": 0,
+    "neutral": 2
+   },
+   "absorption": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 1,
+    "negative": 3,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 1
+   },
+   "expiration": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 세** 모이스춰라이징 크림 구형 550g 1개": {
+   "texture_feel": {
+    "positive": 9,
+    "negative": 3,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 41,
+    "negative": 9,
+    "neutral": 1
+   },
+   "volume": {
+    "positive": 12,
+    "negative": 0,
+    "neutral": 2
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 7,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 19,
+    "negative": 6,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 2,
+    "negative": 3,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 11,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 12,
+    "negative": 7,
+    "neutral": 2
+   },
+   "formulation": {
+    "positive": 2,
+    "negative": 3,
+    "neutral": 2
+   },
+   "efficacy": {
+    "positive": 9,
+    "negative": 4,
+    "neutral": 2
+   },
+   "irritation": {
+    "positive": 9,
+    "negative": 1,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 13,
+    "negative": 17,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 7,
+    "negative": 3,
+    "neutral": 2
+   },
+   "spreadability": {
+    "positive": 12,
+    "negative": 2,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 속** 틴트 1.6g 1개": {
+   "color_payoff": {
+    "positive": 19,
+    "negative": 8,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 12,
+    "negative": 12,
+    "neutral": 5
+   },
+   "quality": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 8,
+    "negative": 16,
+    "neutral": 2
+   },
+   "color": {
+    "positive": 18,
+    "negative": 12,
+    "neutral": 1
+   },
+   "adherence": {
+    "positive": 4,
+    "negative": 5,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 7,
+    "negative": 2,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 14,
+    "negative": 3,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 3,
+    "negative": 4,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 9,
+    "negative": 2,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 0,
+    "negative": 0,
+    "neutral": 2
+   },
+   "efficacy": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 0,
+    "negative": 0,
+    "neutral": 1
+   }
+  },
+  "OO 순** 클렌징오일 200ml 1개": {
+   "cleansing_power": {
+    "positive": 8,
+    "negative": 0,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 1
+   },
+   "ingredients": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 11,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 2,
+    "negative": 4,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 1,
+    "negative": 5,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 0,
+    "negative": 0,
+    "neutral": 1
+   },
+   "formulation": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 0,
+    "negative": 0,
+    "neutral": 1
+   },
+   "convenience": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "lather": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 스** 쉐이브 폼 245g 1개": {
+   "texture_feel": {
+    "positive": 14,
+    "negative": 1,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 20,
+    "negative": 9,
+    "neutral": 1
+   },
+   "lather": {
+    "positive": 25,
+    "negative": 2,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 1
+   },
+   "efficacy": {
+    "positive": 13,
+    "negative": 3,
+    "neutral": 1
+   },
+   "skin_type_fit": {
+    "positive": 4,
+    "negative": 3,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 10,
+    "negative": 6,
+    "neutral": 1
+   },
+   "adherence": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 1
+   },
+   "formulation": {
+    "positive": 10,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 26,
+    "negative": 3,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 9,
+    "negative": 1,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 10,
+    "negative": 1,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 시** 퍼펙트 휩 150ml 4개": {
+   "formulation": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 1
+   },
+   "lather": {
+    "positive": 13,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 16,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 12,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 3,
+    "negative": 9,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 13,
+    "negative": 1,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 15,
+    "negative": 2,
+    "neutral": 1
+   },
+   "texture_feel": {
+    "positive": 9,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 1
+   },
+   "expiration": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 1
+   },
+   "efficacy": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 1
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 7,
+    "negative": 3,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 아** 맨 올인원 120ml 1개": {
+   "skin_type_fit": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 1
+   },
+   "scent": {
+    "positive": 9,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 10,
+    "negative": 1,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 아** 모이스춰라이저 400ml 1개": {
+   "moisture": {
+    "positive": 23,
+    "negative": 10,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 11,
+    "negative": 10,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 11,
+    "negative": 10,
+    "neutral": 3
+   },
+   "convenience": {
+    "positive": 15,
+    "negative": 2,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 17,
+    "negative": 8,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 9,
+    "negative": 2,
+    "neutral": 1
+   },
+   "bundle_composition": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 8,
+    "negative": 7,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 6,
+    "negative": 2,
+    "neutral": 1
+   },
+   "efficacy": {
+    "positive": 8,
+    "negative": 0,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 1
+   },
+   "formulation": {
+    "positive": 4,
+    "negative": 4,
+    "neutral": 1
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 아** 폼 핸드솝 파우더향 4500ml 1개": {
+   "price": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 10,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 1
+   },
+   "bundle_composition": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "lather": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 에** 슈퍼 롱래쉬 6ml 1개": {
+   "convenience": {
+    "positive": 2,
+    "negative": 12,
+    "neutral": 1
+   },
+   "longevity": {
+    "positive": 9,
+    "negative": 17,
+    "neutral": 2
+   },
+   "efficacy": {
+    "positive": 6,
+    "negative": 26,
+    "neutral": 2
+   },
+   "irritation": {
+    "positive": 0,
+    "negative": 3,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 4,
+    "negative": 8,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 2,
+    "negative": 14,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 5,
+    "negative": 11,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 12,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 0,
+    "negative": 7,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 3,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 0,
+    "negative": 3,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "color_payoff": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 0,
+    "negative": 4,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 옴므 아** 올인원 200ml 1개": {
+   "price": {
+    "positive": 1,
+    "negative": 5,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 질** 쉐이빙폼 175g 1개": {
+   "lather": {
+    "positive": 22,
+    "negative": 3,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 15,
+    "negative": 3,
+    "neutral": 2
+   },
+   "formulation": {
+    "positive": 8,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 7,
+    "negative": 2,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 13,
+    "negative": 1,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 8,
+    "negative": 11,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 47,
+    "negative": 5,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 9,
+    "negative": 3,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 20,
+    "negative": 0,
+    "neutral": 1
+   },
+   "scent": {
+    "positive": 9,
+    "negative": 8,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 13,
+    "negative": 2,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 12,
+    "negative": 6,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 3,
+    "negative": 3,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 1
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 코** 옴므 스킨 140ml": {
+   "price": {
+    "positive": 11,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 8,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 11,
+    "negative": 2,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 2,
+    "negative": 4,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 0,
+    "negative": 4,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 클** 클렌징젤 400ml 1개": {
+   "moisture": {
+    "positive": 25,
+    "negative": 2,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 23,
+    "negative": 3,
+    "neutral": 3
+   },
+   "scent": {
+    "positive": 15,
+    "negative": 13,
+    "neutral": 2
+   },
+   "irritation": {
+    "positive": 50,
+    "negative": 0,
+    "neutral": 2
+   },
+   "cleansing_power": {
+    "positive": 41,
+    "negative": 7,
+    "neutral": 5
+   },
+   "efficacy": {
+    "positive": 21,
+    "negative": 0,
+    "neutral": 4
+   },
+   "glow_skin_tone": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 19,
+    "negative": 9,
+    "neutral": 1
+   },
+   "skin_type_fit": {
+    "positive": 21,
+    "negative": 0,
+    "neutral": 3
+   },
+   "packaging": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 18,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 20,
+    "negative": 2,
+    "neutral": 0
+   },
+   "lather": {
+    "positive": 8,
+    "negative": 11,
+    "neutral": 2
+   },
+   "color": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 3
+   },
+   "longevity": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 클렌징 폼 150ml 1개": {
+   "irritation": {
+    "positive": 18,
+    "negative": 0,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 10,
+    "negative": 0,
+    "neutral": 1
+   },
+   "texture_feel": {
+    "positive": 20,
+    "negative": 2,
+    "neutral": 2
+   },
+   "cleansing_power": {
+    "positive": 27,
+    "negative": 2,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 10,
+    "negative": 2,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 5
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 6,
+    "neutral": 0
+   },
+   "lather": {
+    "positive": 16,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 12,
+    "negative": 0,
+    "neutral": 1
+   },
+   "scent": {
+    "positive": 15,
+    "negative": 7,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 16,
+    "negative": 3,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 1,
+    "negative": 3,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 4
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   }
+  },
+  "OO 프** 아이팔레트 6g 1개": {
+   "skin_type_fit": {
+    "positive": 2,
+    "negative": 5,
+    "neutral": 2
+   },
+   "color": {
+    "positive": 31,
+    "negative": 52,
+    "neutral": 1
+   },
+   "formulation": {
+    "positive": 3,
+    "negative": 25,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 3,
+    "negative": 7,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 14,
+    "negative": 11,
+    "neutral": 0
+   },
+   "color_payoff": {
+    "positive": 15,
+    "negative": 37,
+    "neutral": 3
+   },
+   "quality": {
+    "positive": 3,
+    "negative": 5,
+    "neutral": 3
+   },
+   "longevity": {
+    "positive": 12,
+    "negative": 8,
+    "neutral": 2
+   },
+   "texture_feel": {
+    "positive": 3,
+    "negative": 7,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 3,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 3,
+    "negative": 3,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 12,
+    "negative": 2,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 6,
+    "negative": 3,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 4,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 8,
+    "negative": 22,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 6,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 4,
+    "negative": 6,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 한** 립밤 4g 1개": {
+   "spreadability": {
+    "positive": 21,
+    "negative": 10,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 18,
+    "negative": 17,
+    "neutral": 4
+   },
+   "glow_skin_tone": {
+    "positive": 11,
+    "negative": 7,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 22,
+    "negative": 33,
+    "neutral": 2
+   },
+   "convenience": {
+    "positive": 9,
+    "negative": 7,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 10,
+    "negative": 12,
+    "neutral": 3
+   },
+   "color_payoff": {
+    "positive": 19,
+    "negative": 11,
+    "neutral": 6
+   },
+   "longevity": {
+    "positive": 5,
+    "negative": 9,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 6,
+    "negative": 2,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 6,
+    "negative": 5,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 4,
+    "negative": 2,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 12,
+    "negative": 17,
+    "neutral": 1
+   },
+   "texture_feel": {
+    "positive": 7,
+    "negative": 4,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 4,
+    "negative": 3,
+    "neutral": 1
+   },
+   "bundle_composition": {
+    "positive": 5,
+    "negative": 6,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 1
+   },
+   "formulation": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 2
+   },
+   "volume": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 헤** 옴므 플루이드 110ml 1개": {
+   "scent": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 1
+   },
+   "convenience": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 1
+   },
+   "volume": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "efficacy": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 후** 립케어 4.8g 1개": {
+   "price": {
+    "positive": 21,
+    "negative": 12,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 45,
+    "negative": 42,
+    "neutral": 6
+   },
+   "color_payoff": {
+    "positive": 48,
+    "negative": 30,
+    "neutral": 5
+   },
+   "convenience": {
+    "positive": 41,
+    "negative": 17,
+    "neutral": 2
+   },
+   "color": {
+    "positive": 27,
+    "negative": 16,
+    "neutral": 3
+   },
+   "moisture": {
+    "positive": 59,
+    "negative": 48,
+    "neutral": 5
+   },
+   "volume": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 5,
+    "negative": 5,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 4,
+    "negative": 8,
+    "neutral": 1
+   },
+   "glow_skin_tone": {
+    "positive": 19,
+    "negative": 8,
+    "neutral": 1
+   },
+   "longevity": {
+    "positive": 9,
+    "negative": 29,
+    "neutral": 2
+   },
+   "spreadability": {
+    "positive": 32,
+    "negative": 10,
+    "neutral": 1
+   },
+   "texture_feel": {
+    "positive": 10,
+    "negative": 4,
+    "neutral": 1
+   },
+   "skin_type_fit": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 1
+   },
+   "efficacy": {
+    "positive": 13,
+    "negative": 5,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 0,
+    "negative": 9,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 6,
+    "negative": 3,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  }
+ },
+ "batch": {
+  "OO 그** 선 플러스 50ml 1개": {
+   "efficacy": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 4,
+    "negative": 9,
+    "neutral": 2
+   },
+   "moisture": {
+    "positive": 5,
+    "negative": 6,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 17,
+    "negative": 6,
+    "neutral": 1
+   },
+   "absorption": {
+    "positive": 13,
+    "negative": 2,
+    "neutral": 1
+   },
+   "convenience": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 22,
+    "negative": 5,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 13,
+    "negative": 4,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 22,
+    "neutral": 1
+   },
+   "color": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 6,
+    "negative": 2,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 5,
+    "negative": 3,
+    "neutral": 1
+   },
+   "color_payoff": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 5,
+    "negative": 5,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 4,
+    "negative": 11,
+    "neutral": 1
+   },
+   "skin_type_fit": {
+    "positive": 7,
+    "negative": 3,
+    "neutral": 1
+   },
+   "adherence": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 14,
+    "negative": 7,
+    "neutral": 5
+   },
+   "quality": {
+    "positive": 9,
+    "negative": 4,
+    "neutral": 1
+   },
+   "ingredients": {
+    "positive": 13,
+    "negative": 3,
+    "neutral": 0
+   }
+  },
+  "OO 데일리 바디로션 450ml 2개": {
+   "efficacy": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 13,
+    "negative": 14,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 22,
+    "negative": 11,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 5,
+    "negative": 6,
+    "neutral": 1
+   },
+   "absorption": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 2,
+    "negative": 3,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   }
+  },
+  "OO 딥 클린 클렌저 175g 1개": {
+   "efficacy": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 2,
+    "negative": 3,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 17,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 1,
+    "negative": 4,
+    "neutral": 1
+   },
+   "convenience": {
+    "positive": 6,
+    "negative": 2,
+    "neutral": 1
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 45,
+    "negative": 4,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 0,
+    "negative": 4,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 9,
+    "negative": 4,
+    "neutral": 2
+   },
+   "glow_skin_tone": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 0,
+    "negative": 3,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 0,
+    "negative": 0,
+    "neutral": 1
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 1
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 18,
+    "negative": 6,
+    "neutral": 1
+   },
+   "lather": {
+    "positive": 30,
+    "negative": 3,
+    "neutral": 1
+   }
+  },
+  "OO 맨 쿨** 쉐이빙젤 200ml 1개": {
+   "price": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "lather": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 0
+   }
+  },
+  "OO 맨** 케어 4.8g 1개": {
+   "efficacy": {
+    "positive": 20,
+    "negative": 17,
+    "neutral": 2
+   },
+   "scent": {
+    "positive": 6,
+    "negative": 16,
+    "neutral": 3
+   },
+   "moisture": {
+    "positive": 22,
+    "negative": 16,
+    "neutral": 3
+   },
+   "price": {
+    "positive": 9,
+    "negative": 6,
+    "neutral": 3
+   },
+   "absorption": {
+    "positive": 9,
+    "negative": 3,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 1
+   },
+   "spreadability": {
+    "positive": 9,
+    "negative": 7,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 5,
+    "negative": 3,
+    "neutral": 2
+   },
+   "color": {
+    "positive": 1,
+    "negative": 3,
+    "neutral": 2
+   },
+   "longevity": {
+    "positive": 6,
+    "negative": 9,
+    "neutral": 2
+   },
+   "formulation": {
+    "positive": 9,
+    "negative": 7,
+    "neutral": 2
+   },
+   "packaging": {
+    "positive": 5,
+    "negative": 2,
+    "neutral": 1
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 4,
+    "neutral": 1
+   },
+   "skin_type_fit": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 1
+   },
+   "adherence": {
+    "positive": 4,
+    "negative": 3,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 14,
+    "negative": 10,
+    "neutral": 2
+   },
+   "quality": {
+    "positive": 3,
+    "negative": 4,
+    "neutral": 2
+   },
+   "design": {
+    "positive": 6,
+    "negative": 3,
+    "neutral": 1
+   }
+  },
+  "OO 멀티 선크림 70ml 1개": {
+   "efficacy": {
+    "positive": 4,
+    "negative": 2,
+    "neutral": 2
+   },
+   "scent": {
+    "positive": 0,
+    "negative": 14,
+    "neutral": 3
+   },
+   "moisture": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 24,
+    "negative": 0,
+    "neutral": 2
+   },
+   "absorption": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 9,
+    "negative": 2,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 9,
+    "negative": 3,
+    "neutral": 6
+   },
+   "glow_skin_tone": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 6,
+    "negative": 3,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 4,
+    "negative": 3,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 4,
+    "negative": 3,
+    "neutral": 2
+   },
+   "ingredients": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 멘** 포밍워시 200ml 2개": {
+   "efficacy": {
+    "positive": 9,
+    "negative": 5,
+    "neutral": 17
+   },
+   "scent": {
+    "positive": 1,
+    "negative": 14,
+    "neutral": 17
+   },
+   "moisture": {
+    "positive": 5,
+    "negative": 22,
+    "neutral": 9
+   },
+   "price": {
+    "positive": 9,
+    "negative": 10,
+    "neutral": 8
+   },
+   "absorption": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 44,
+    "negative": 2,
+    "neutral": 3
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 13,
+    "negative": 4,
+    "neutral": 1
+   },
+   "volume": {
+    "positive": 3,
+    "negative": 17,
+    "neutral": 3
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 2,
+    "negative": 4,
+    "neutral": 2
+   },
+   "packaging": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 1
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 5,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 17,
+    "neutral": 1
+   },
+   "skin_type_fit": {
+    "positive": 7,
+    "negative": 5,
+    "neutral": 3
+   },
+   "texture_feel": {
+    "positive": 16,
+    "negative": 6,
+    "neutral": 2
+   },
+   "quality": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 18,
+    "negative": 5,
+    "neutral": 2
+   },
+   "lather": {
+    "positive": 25,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 벨** 립틴트 4g 1개": {
+   "scent": {
+    "positive": 3,
+    "negative": 6,
+    "neutral": 2
+   },
+   "moisture": {
+    "positive": 10,
+    "negative": 9,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 12,
+    "negative": 5,
+    "neutral": 4
+   },
+   "absorption": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 8,
+    "negative": 1,
+    "neutral": 1
+   },
+   "spreadability": {
+    "positive": 36,
+    "negative": 9,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 0,
+    "negative": 6,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 44,
+    "negative": 18,
+    "neutral": 6
+   },
+   "longevity": {
+    "positive": 14,
+    "negative": 52,
+    "neutral": 5
+   },
+   "formulation": {
+    "positive": 5,
+    "negative": 3,
+    "neutral": 2
+   },
+   "color_payoff": {
+    "positive": 36,
+    "negative": 22,
+    "neutral": 4
+   },
+   "glow_skin_tone": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 2,
+    "negative": 3,
+    "neutral": 1
+   },
+   "adherence": {
+    "positive": 4,
+    "negative": 10,
+    "neutral": 1
+   },
+   "texture_feel": {
+    "positive": 22,
+    "negative": 14,
+    "neutral": 2
+   },
+   "quality": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 브라이트닝 업 선 플러스 50ml 1개": {
+   "efficacy": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 0,
+    "negative": 9,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 4,
+    "negative": 6,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 13,
+    "negative": 3,
+    "neutral": 1
+   },
+   "absorption": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 16,
+    "negative": 4,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 9,
+    "negative": 3,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 9,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "color_payoff": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 1
+   },
+   "glow_skin_tone": {
+    "positive": 25,
+    "negative": 3,
+    "neutral": 7
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 6,
+    "negative": 4,
+    "neutral": 1
+   },
+   "skin_type_fit": {
+    "positive": 10,
+    "negative": 3,
+    "neutral": 4
+   },
+   "adherence": {
+    "positive": 7,
+    "negative": 2,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 17,
+    "negative": 5,
+    "neutral": 2
+   },
+   "quality": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 뿌** 옴므 익스트림 EDT 100ml": {
+   "scent": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 샤** 섀도우 스틱 1.4g 1개": {
+   "price": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 5,
+    "negative": 9,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 4,
+    "negative": 4,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 7,
+    "neutral": 1
+   },
+   "color_payoff": {
+    "positive": 0,
+    "negative": 9,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 1
+   },
+   "bundle_composition": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 0,
+    "negative": 5,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 2,
+    "negative": 3,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 선 메이트 70ml 1개": {
+   "efficacy": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 2
+   },
+   "scent": {
+    "positive": 9,
+    "negative": 5,
+    "neutral": 4
+   },
+   "moisture": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 2,
+    "negative": 6,
+    "neutral": 2
+   },
+   "absorption": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 14,
+    "negative": 1,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 9,
+    "neutral": 3
+   },
+   "longevity": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 5,
+    "negative": 2,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 1
+   },
+   "bundle_composition": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 1
+   },
+   "texture_feel": {
+    "positive": 4,
+    "negative": 3,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 세** 모이스춰라이징 크림 구형 550g 1개": {
+   "efficacy": {
+    "positive": 18,
+    "negative": 13,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 6,
+    "negative": 9,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 41,
+    "negative": 14,
+    "neutral": 2
+   },
+   "price": {
+    "positive": 14,
+    "negative": 22,
+    "neutral": 1
+   },
+   "absorption": {
+    "positive": 11,
+    "negative": 4,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 9,
+    "negative": 10,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 12,
+    "negative": 6,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 9,
+    "negative": 4,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 13,
+    "negative": 2,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 8,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 2,
+    "negative": 5,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 2,
+    "negative": 4,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 4,
+    "negative": 6,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 6,
+    "negative": 10,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 1,
+    "negative": 4,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   }
+  },
+  "OO 속** 틴트 1.6g 1개": {
+   "scent": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "moisture": {
+    "positive": 4,
+    "negative": 4,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 8,
+    "negative": 1,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 13,
+    "negative": 1,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 6,
+    "negative": 2,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 19,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 16,
+    "negative": 14,
+    "neutral": 1
+   },
+   "longevity": {
+    "positive": 6,
+    "negative": 19,
+    "neutral": 0
+   },
+   "color_payoff": {
+    "positive": 14,
+    "negative": 0,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 0,
+    "negative": 3,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 1
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   }
+  },
+  "OO 순** 클렌징오일 200ml 1개": {
+   "scent": {
+    "positive": 2,
+    "negative": 3,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 1,
+    "negative": 4,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 1
+   },
+   "expiration": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "lather": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 스** 쉐이브 폼 245g 1개": {
+   "efficacy": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 6,
+    "negative": 9,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 14,
+    "negative": 2,
+    "neutral": 4
+   },
+   "convenience": {
+    "positive": 6,
+    "negative": 2,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 9,
+    "negative": 14,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 9,
+    "negative": 2,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 17,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 5,
+    "negative": 3,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 6,
+    "negative": 4,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "lather": {
+    "positive": 16,
+    "negative": 3,
+    "neutral": 0
+   }
+  },
+  "OO 시** 퍼펙트 휩 150ml 4개": {
+   "efficacy": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 6,
+    "negative": 4,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 11,
+    "negative": 1,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 1,
+    "negative": 10,
+    "neutral": 2
+   },
+   "convenience": {
+    "positive": 14,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 13,
+    "negative": 2,
+    "neutral": 0
+   },
+   "lather": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 아** 맨 올인원 120ml 1개": {
+   "efficacy": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 7,
+    "negative": 2,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 8,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 0
+   },
+   "color_payoff": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "glow_skin_tone": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 아** 모이스춰라이저 400ml 1개": {
+   "efficacy": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 6,
+    "negative": 12,
+    "neutral": 4
+   },
+   "moisture": {
+    "positive": 17,
+    "negative": 13,
+    "neutral": 2
+   },
+   "price": {
+    "positive": 5,
+    "negative": 9,
+    "neutral": 1
+   },
+   "absorption": {
+    "positive": 7,
+    "negative": 6,
+    "neutral": 1
+   },
+   "convenience": {
+    "positive": 6,
+    "negative": 3,
+    "neutral": 2
+   },
+   "spreadability": {
+    "positive": 5,
+    "negative": 2,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 7,
+    "negative": 4,
+    "neutral": 2
+   },
+   "longevity": {
+    "positive": 2,
+    "negative": 6,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 5,
+    "negative": 9,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 5,
+    "negative": 3,
+    "neutral": 1
+   },
+   "bundle_composition": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 4,
+    "negative": 3,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 아** 폼 핸드솝 파우더향 4500ml 1개": {
+   "efficacy": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 1
+   },
+   "moisture": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 5,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "lather": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 에** 슈퍼 롱래쉬 6ml 1개": {
+   "efficacy": {
+    "positive": 2,
+    "negative": 22,
+    "neutral": 2
+   },
+   "scent": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 1,
+    "negative": 6,
+    "neutral": 1
+   },
+   "convenience": {
+    "positive": 3,
+    "negative": 14,
+    "neutral": 6
+   },
+   "spreadability": {
+    "positive": 2,
+    "negative": 11,
+    "neutral": 3
+   },
+   "irritation": {
+    "positive": 0,
+    "negative": 8,
+    "neutral": 1
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 9,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 14,
+    "negative": 8,
+    "neutral": 1
+   },
+   "formulation": {
+    "positive": 5,
+    "negative": 15,
+    "neutral": 5
+   },
+   "packaging": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 2,
+    "negative": 17,
+    "neutral": 1
+   },
+   "texture_feel": {
+    "positive": 3,
+    "negative": 15,
+    "neutral": 3
+   },
+   "quality": {
+    "positive": 2,
+    "negative": 3,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 옴므 아** 올인원 200ml 1개": {
+   "scent": {
+    "positive": 9,
+    "negative": 1,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 1,
+    "negative": 4,
+    "neutral": 1
+   },
+   "absorption": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 6,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 질** 쉐이빙폼 175g 1개": {
+   "efficacy": {
+    "positive": 9,
+    "negative": 1,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 8,
+    "negative": 6,
+    "neutral": 2
+   },
+   "price": {
+    "positive": 22,
+    "negative": 5,
+    "neutral": 1
+   },
+   "convenience": {
+    "positive": 5,
+    "negative": 4,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 9,
+    "negative": 4,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 3,
+    "negative": 10,
+    "neutral": 1
+   },
+   "formulation": {
+    "positive": 7,
+    "negative": 3,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 8,
+    "neutral": 1
+   },
+   "expiration": {
+    "positive": 2,
+    "negative": 4,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 4,
+    "negative": 2,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 9,
+    "negative": 1,
+    "neutral": 1
+   },
+   "lather": {
+    "positive": 16,
+    "negative": 2,
+    "neutral": 0
+   }
+  },
+  "OO 코** 옴므 스킨 140ml": {
+   "scent": {
+    "positive": 7,
+    "negative": 2,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 0,
+    "negative": 4,
+    "neutral": 1
+   },
+   "volume": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 3,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 4,
+    "negative": 2,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 0,
+    "negative": 3,
+    "neutral": 0
+   }
+  },
+  "OO 클** 클렌징젤 400ml 1개": {
+   "efficacy": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 5,
+    "negative": 12,
+    "neutral": 2
+   },
+   "moisture": {
+    "positive": 17,
+    "negative": 3,
+    "neutral": 2
+   },
+   "price": {
+    "positive": 3,
+    "negative": 10,
+    "neutral": 1
+   },
+   "convenience": {
+    "positive": 8,
+    "negative": 1,
+    "neutral": 0
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 22,
+    "negative": 1,
+    "neutral": 2
+   },
+   "volume": {
+    "positive": 16,
+    "negative": 1,
+    "neutral": 1
+   },
+   "longevity": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 2
+   },
+   "packaging": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 1
+   },
+   "bundle_composition": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 2
+   },
+   "texture_feel": {
+    "positive": 5,
+    "negative": 3,
+    "neutral": 3
+   },
+   "cleansing_power": {
+    "positive": 10,
+    "negative": 13,
+    "neutral": 6
+   },
+   "lather": {
+    "positive": 4,
+    "negative": 13,
+    "neutral": 2
+   }
+  },
+  "OO 클렌징 폼 150ml 1개": {
+   "efficacy": {
+    "positive": 4,
+    "negative": 2,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 7,
+    "negative": 9,
+    "neutral": 4
+   },
+   "moisture": {
+    "positive": 7,
+    "negative": 3,
+    "neutral": 0
+   },
+   "price": {
+    "positive": 1,
+    "negative": 4,
+    "neutral": 1
+   },
+   "convenience": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 1
+   },
+   "spreadability": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 9,
+    "negative": 0,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 4,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "longevity": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "formulation": {
+    "positive": 7,
+    "negative": 1,
+    "neutral": 3
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "expiration": {
+    "positive": 2,
+    "negative": 3,
+    "neutral": 1
+   },
+   "skin_type_fit": {
+    "positive": 6,
+    "negative": 1,
+    "neutral": 1
+   },
+   "texture_feel": {
+    "positive": 5,
+    "negative": 1,
+    "neutral": 2
+   },
+   "quality": {
+    "positive": 2,
+    "negative": 0,
+    "neutral": 0
+   },
+   "ingredients": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 17,
+    "negative": 2,
+    "neutral": 3
+   },
+   "lather": {
+    "positive": 8,
+    "negative": 2,
+    "neutral": 2
+   }
+  },
+  "OO 프** 아이팔레트 6g 1개": {
+   "price": {
+    "positive": 3,
+    "negative": 14,
+    "neutral": 2
+   },
+   "convenience": {
+    "positive": 1,
+    "negative": 6,
+    "neutral": 1
+   },
+   "spreadability": {
+    "positive": 9,
+    "negative": 10,
+    "neutral": 2
+   },
+   "irritation": {
+    "positive": 0,
+    "negative": 2,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 0,
+    "negative": 4,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 20,
+    "negative": 49,
+    "neutral": 4
+   },
+   "longevity": {
+    "positive": 14,
+    "negative": 13,
+    "neutral": 1
+   },
+   "color_payoff": {
+    "positive": 16,
+    "negative": 30,
+    "neutral": 3
+   },
+   "packaging": {
+    "positive": 4,
+    "negative": 9,
+    "neutral": 1
+   },
+   "bundle_composition": {
+    "positive": 6,
+    "negative": 8,
+    "neutral": 2
+   },
+   "expiration": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "skin_type_fit": {
+    "positive": 4,
+    "negative": 5,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 7,
+    "negative": 8,
+    "neutral": 1
+   },
+   "texture_feel": {
+    "positive": 5,
+    "negative": 7,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 3,
+    "negative": 4,
+    "neutral": 0
+   },
+   "cleansing_power": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 7,
+    "negative": 8,
+    "neutral": 1
+   }
+  },
+  "OO 한** 립밤 4g 1개": {
+   "efficacy": {
+    "positive": 4,
+    "negative": 14,
+    "neutral": 2
+   },
+   "scent": {
+    "positive": 8,
+    "negative": 13,
+    "neutral": 3
+   },
+   "moisture": {
+    "positive": 22,
+    "negative": 25,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 12,
+    "negative": 16,
+    "neutral": 3
+   },
+   "absorption": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 7,
+    "negative": 4,
+    "neutral": 1
+   },
+   "spreadability": {
+    "positive": 14,
+    "negative": 14,
+    "neutral": 2
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 14,
+    "negative": 20,
+    "neutral": 4
+   },
+   "longevity": {
+    "positive": 4,
+    "negative": 11,
+    "neutral": 2
+   },
+   "formulation": {
+    "positive": 5,
+    "negative": 3,
+    "neutral": 1
+   },
+   "color_payoff": {
+    "positive": 10,
+    "negative": 14,
+    "neutral": 3
+   },
+   "glow_skin_tone": {
+    "positive": 2,
+    "negative": 2,
+    "neutral": 1
+   },
+   "packaging": {
+    "positive": 6,
+    "negative": 5,
+    "neutral": 2
+   },
+   "bundle_composition": {
+    "positive": 4,
+    "negative": 6,
+    "neutral": 1
+   },
+   "texture_feel": {
+    "positive": 7,
+    "negative": 9,
+    "neutral": 3
+   },
+   "quality": {
+    "positive": 9,
+    "negative": 16,
+    "neutral": 2
+   },
+   "ingredients": {
+    "positive": 3,
+    "negative": 0,
+    "neutral": 1
+   },
+   "design": {
+    "positive": 7,
+    "negative": 4,
+    "neutral": 1
+   }
+  },
+  "OO 헤** 옴므 플루이드 110ml 1개": {
+   "efficacy": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 1
+   },
+   "price": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "absorption": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 4,
+    "negative": 0,
+    "neutral": 0
+   },
+   "irritation": {
+    "positive": 1,
+    "negative": 2,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 1,
+    "negative": 1,
+    "neutral": 0
+   },
+   "quality": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0
+   }
+  },
+  "OO 후** 립케어 4.8g 1개": {
+   "efficacy": {
+    "positive": 5,
+    "negative": 9,
+    "neutral": 0
+   },
+   "scent": {
+    "positive": 9,
+    "negative": 24,
+    "neutral": 6
+   },
+   "moisture": {
+    "positive": 17,
+    "negative": 42,
+    "neutral": 3
+   },
+   "price": {
+    "positive": 9,
+    "negative": 7,
+    "neutral": 2
+   },
+   "absorption": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   },
+   "convenience": {
+    "positive": 6,
+    "negative": 6,
+    "neutral": 1
+   },
+   "spreadability": {
+    "positive": 14,
+    "negative": 6,
+    "neutral": 1
+   },
+   "irritation": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "volume": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 0
+   },
+   "color": {
+    "positive": 6,
+    "negative": 6,
+    "neutral": 2
+   },
+   "longevity": {
+    "positive": 6,
+    "negative": 26,
+    "neutral": 1
+   },
+   "formulation": {
+    "positive": 5,
+    "negative": 9,
+    "neutral": 1
+   },
+   "color_payoff": {
+    "positive": 13,
+    "negative": 25,
+    "neutral": 4
+   },
+   "glow_skin_tone": {
+    "positive": 7,
+    "negative": 0,
+    "neutral": 0
+   },
+   "packaging": {
+    "positive": 3,
+    "negative": 4,
+    "neutral": 0
+   },
+   "bundle_composition": {
+    "positive": 0,
+    "negative": 0,
+    "neutral": 1
+   },
+   "expiration": {
+    "positive": 0,
+    "negative": 1,
+    "neutral": 0
+   },
+   "adherence": {
+    "positive": 0,
+    "negative": 8,
+    "neutral": 0
+   },
+   "texture_feel": {
+    "positive": 9,
+    "negative": 13,
+    "neutral": 3
+   },
+   "quality": {
+    "positive": 8,
+    "negative": 9,
+    "neutral": 0
+   },
+   "design": {
+    "positive": 3,
+    "negative": 1,
+    "neutral": 0
+   }
+  }
+ }
+}

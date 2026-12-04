@@ -1,0 +1,4 @@
+﻿config,title_method,review_method,rule_prefilter,f1,precision,recall,polarity_acc_joint,llm_calls,n,review_cost_per_1000_usd,est_cost_per_1000_products_usd
+all_sonnet,sonnet_zero,sonnet_json,False,0.7882,0.7318,0.854,0.9636,300,300,3.0339,77.892
+hybrid_haiku,regex,haiku_json,False,0.7694,0.7177,0.829,0.9674,300,300,0.2311,5.6666
+hybrid_haiku_prefilter,regex,haiku_json,True,0.7699,0.7218,0.825,0.9672,296,300,0.2282,5.5931

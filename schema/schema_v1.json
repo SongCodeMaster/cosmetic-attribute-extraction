@@ -8,7 +8,123 @@
     "지속력": "지속력/유지력"
   },
   "conditional": {
-    "보습력/수분감/쿨링감": {"메이크업/뷰티소품": "보습", "남성화장품": "__EXCLUDE__"}
+    "보습력/수분감/쿨링감": {
+      "메이크업/뷰티소품": "보습",
+      "남성화장품": "__EXCLUDE__"
+    }
   },
-  "exclude_lt50": ["청량감/쿨링감", "커버력", "사이즈/두께", "탄력", "클렌징/제거력"]
+  "exclude_lt50": [
+    "청량감/쿨링감",
+    "커버력",
+    "사이즈/두께",
+    "탄력",
+    "클렌징/제거력"
+  ],
+  "attributes": [
+    {
+      "key": "efficacy",
+      "ko": "기능/효과"
+    },
+    {
+      "key": "scent",
+      "ko": "향"
+    },
+    {
+      "key": "moisture",
+      "ko": "보습"
+    },
+    {
+      "key": "price",
+      "ko": "가격"
+    },
+    {
+      "key": "absorption",
+      "ko": "흡수력"
+    },
+    {
+      "key": "convenience",
+      "ko": "편의성/활용성"
+    },
+    {
+      "key": "spreadability",
+      "ko": "발림성"
+    },
+    {
+      "key": "irritation",
+      "ko": "자극성"
+    },
+    {
+      "key": "volume",
+      "ko": "용량"
+    },
+    {
+      "key": "color",
+      "ko": "색상"
+    },
+    {
+      "key": "longevity",
+      "ko": "지속력/유지력"
+    },
+    {
+      "key": "formulation",
+      "ko": "제형"
+    },
+    {
+      "key": "color_payoff",
+      "ko": "발색력"
+    },
+    {
+      "key": "glow_skin_tone",
+      "ko": "윤기/피부(톤)"
+    },
+    {
+      "key": "packaging",
+      "ko": "용기"
+    },
+    {
+      "key": "bundle_composition",
+      "ko": "제품구성"
+    },
+    {
+      "key": "expiration",
+      "ko": "유통기한"
+    },
+    {
+      "key": "skin_type_fit",
+      "ko": "피부타입"
+    },
+    {
+      "key": "adherence",
+      "ko": "밀착력/접착력"
+    },
+    {
+      "key": "texture_feel",
+      "ko": "사용감"
+    },
+    {
+      "key": "quality",
+      "ko": "품질"
+    },
+    {
+      "key": "ingredients",
+      "ko": "성분"
+    },
+    {
+      "key": "cleansing_power",
+      "ko": "세정력"
+    },
+    {
+      "key": "design",
+      "ko": "디자인"
+    },
+    {
+      "key": "lather",
+      "ko": "거품력"
+    }
+  ],
+  "ignore_on_both_sides": {
+    "남성화장품": [
+      "moisture"
+    ]
+  }
 }

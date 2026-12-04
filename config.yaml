@@ -1,0 +1,38 @@
+# 모든 실험 값은 여기서 바꾼다. 코드에 숫자를 박지 않는다.
+data_dir: data
+schema_path: schema/schema_v1.json
+cache_dir: cache
+results_dir: results
+seed: 42
+budget_usd: 4.5            # 누적 비용이 넘으면 LLM 호출 중단
+
+models:
+  small: claude-haiku-5-5
+  large: claude-sonnet-5-5
+
+# USD per 1M tokens. 출처: https://platform.claude.com/docs/en/about-claude/pricing (2026-12-03 확인)
+prices:
+  claude-haiku-5-5:  {input: 0.10, output: 0.50}
+  claude-sonnet-5-5: {input: 2.00, output: 10.00}
+
+track_a:
+  few_shot: 5
+track_b:
+  sample: 300
+  format_sample: 50
+  format_repeats: 3
+  error_sample: 30
+track_c:
+  products: 30
+  min_reviews: 10
+judge:
+  pos: 0.6
+  neg: 0.4
+  min_mentions: 3
+selection:
+  min_gold: 20
+
+pipeline:
+  title: regex
+  review: haiku_json
+  rule_prefilter: false

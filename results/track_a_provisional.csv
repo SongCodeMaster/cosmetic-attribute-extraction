@@ -1,0 +1,5 @@
+﻿method,f1_product_type,f1_volume_value,f1_volume_unit,f1_quantity,f1_macro,ci_low,ci_high,n,cost_per_1000_usd,seconds
+regex,1.0,1.0,1.0,1.0,1.0,1.0,1.0,199,0.0,0.1
+haiku_zero,0.9258,0.9965,0.9965,1.0,0.9797,0.9691,0.9891,199,0.1895,265.4
+haiku_fewshot,0.9091,1.0,1.0,1.0,0.9773,0.9665,0.9861,199,0.1912,200.3
+sonnet_zero,0.9821,1.0,1.0,1.0,0.9955,0.991,0.9987,199,3.5162,339.5

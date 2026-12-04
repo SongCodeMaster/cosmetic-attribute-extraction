@@ -1,0 +1,6 @@
+﻿product,pred,gold
+OO 스킨로션 200ml,"{'product_type': '스킨토너', 'volume_value': 200, 'volume_unit': 'ml', 'quantity': None}","{'product_type': '로션에멀젼', 'volume_value': 200, 'volume_unit': 'ml', 'quantity': None}"
+OO 시** 퍼펙트 휩 150ml 4개,"{'product_type': None, 'volume_value': 150, 'volume_unit': 'ml', 'quantity': 4}","{'product_type': '클렌저', 'volume_value': 150, 'volume_unit': 'ml', 'quantity': 4}"
+OO 온** 모이스처라이저,"{'product_type': None, 'volume_value': None, 'volume_unit': None, 'quantity': None}","{'product_type': '로션에멀젼', 'volume_value': None, 'volume_unit': None, 'quantity': None}"
+OO 트** 플루이드,"{'product_type': None, 'volume_value': None, 'volume_unit': None, 'quantity': None}","{'product_type': '로션에멀젼', 'volume_value': None, 'volume_unit': None, 'quantity': None}"
+OO 퍼** 스킨밀크 에센스 1000ml,"{'product_type': '에센스', 'volume_value': 1000, 'volume_unit': 'ml', 'quantity': None}","{'product_type': '로션에멀젼', 'volume_value': 1000, 'volume_unit': 'ml', 'quantity': None}"

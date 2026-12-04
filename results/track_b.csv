@@ -1,0 +1,4 @@
+﻿method,precision,recall,f1,f1_ci_low,f1_ci_high,polarity_acc_semeval,polarity_acc_joint,n,cost_per_1000_usd,seconds
+rule,0.8145,0.742,0.7766,0.758,0.7945,,0.7373,300,0.0,0.0
+haiku_json,0.7177,0.829,0.7694,0.7489,0.7888,0.8771,0.9674,300,0.2311,69.0
+sonnet_json,0.7318,0.854,0.7882,0.7664,0.8074,0.8481,0.9636,300,3.0339,75.3
