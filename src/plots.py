@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import csv
+import json
 from pathlib import Path
 
 import matplotlib
@@ -18,6 +19,9 @@ for f in font_manager.findSystemFonts():
         break
 plt.rcParams["axes.unicode_minus"] = False
 INK, MUTED, A, B, C = "#1f2328", "#6e7781", "#2f6fdf", "#e0823d", "#3a9e6f"
+
+
+KO = {a["key"]: a["ko"] for a in json.load(open("schema/schema_v1.json", encoding="utf-8"))["attributes"]}
 
 
 def rows(name):
@@ -75,12 +79,54 @@ def track_b_attr():
     ys = range(len(items))
     for m, col, off in (("rule", MUTED, -0.25), ("haiku_json", A, 0), ("sonnet_json", B, 0.25)):
         ax.barh([y + off for y in ys], [v[m] for _, v in items], 0.25, color=col, label=m)
-    ax.set_yticks(list(ys), [f'{k} ({v["n"]})' for k, v in items])
+    ax.set_yticks(list(ys), [f'{KO.get(k, k)} ({v["n"]})' for k, v in items])
     ax.invert_yaxis()
-    ax.legend(frameon=False, fontsize=8, loc="lower right")
-    style(ax, "트랙 B: 속성별 F1 (정답 20건 이상)")
+    ax.legend(["키워드 규칙", "Haiku", "Sonnet"], frameon=False, fontsize=8, loc="upper center",
+              bbox_to_anchor=(0.5, -0.08), ncol=3)
+    ax.set_xlim(0, 1)
+    style(ax, "리뷰 읽기: 속성별 F1 (괄호는 정답 개수, 20건 이상만)")
     fig.tight_layout()
     fig.savefig(FIG / "track_b_attr.png", dpi=200)
+
+
+def catalog_card(product: str, out="catalog_example.png", top=8):
+    """catalog.json의 상품 하나를 카드 모양으로 그린다. 판정은 aggregate.judge와 같은 기준."""
+    import yaml
+    from src.aggregate import judge
+    cfg = yaml.safe_load(open("config.yaml", encoding="utf-8"))["judge"]
+    item = next(x for x in json.load(open(RES / "catalog.json", encoding="utf-8")) if x["product_name"] == product)
+    pa = item["product_attributes"]
+    attrs = sorted(item["perceived_attributes"].items(), key=lambda kv: -sum(kv[1].values()))[:top]
+    fig = plt.figure(figsize=(8, 5.2))
+    fig.text(0.04, 0.94, item["product_name"], fontsize=14, color=INK, weight="bold")
+    unit = f'{pa["volume_value"]}{pa["volume_unit"]}' if pa["volume_value"] is not None else "-"
+    qty = f'{pa["quantity"]}개' if pa["quantity"] else "-"
+    chips = f'용도 {pa["purpose"] or "-"}   ·   제형 {pa["form"] or "-"}   ·   용량 {unit}   ·   수량 {qty}   ·   리뷰 {item["review_count"]}건'
+    fig.text(0.04, 0.885, chips, fontsize=10, color=MUTED)
+    fig.text(0.04, 0.83, "제품 속성: 상품명에서 정규식으로   |   체감 속성: 리뷰마다 Haiku로 읽어 개수로 합산", fontsize=8.5, color=MUTED)
+    ax = fig.add_axes([0.2, 0.16, 0.6, 0.6])
+    names = [KO.get(k, k) for k, _ in attrs]
+    ys = range(len(attrs))
+    left = [0] * len(attrs)
+    for lab, col, txt in (("positive", A, "긍정"), ("neutral", "#c9ced6", "중립"), ("negative", B, "부정")):
+        vals = [c[lab] for _, c in attrs]
+        ax.barh(list(ys), vals, left=left, color=col, label=txt, height=0.6)
+        left = [l + v for l, v in zip(left, vals)]
+    ax.set_yticks(list(ys), names)
+    ax.invert_yaxis()
+    ax.tick_params(colors=MUTED)
+    for s_ in ("top", "right"):
+        ax.spines[s_].set_visible(False)
+    lab_ko = {"positive": "좋음", "negative": "나쁨", "conflict": "의견 갈림", None: "판정 안 함"}
+    for y, (_, c) in zip(ys, attrs):
+        v = judge(c, cfg)
+        fig_x = max(left) * 1.03
+        ax.text(fig_x, y, lab_ko[v], va="center", fontsize=9,
+                color={"positive": A, "negative": B}.get(v, MUTED), weight="bold" if v in ("positive", "negative") else None)
+    ax.set_xlim(0, max(left) * 1.2)
+    ax.text(max(left) * 1.03, -0.9, "판정", fontsize=9, color=MUTED)
+    ax.legend(frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(0.45, -0.1), ncol=3)
+    fig.savefig(FIG / out, dpi=200)
 
 
 def track_c():
@@ -101,6 +147,7 @@ def track_c():
 if __name__ == "__main__":
     FIG.mkdir(parents=True, exist_ok=True)
     track_a()
+    catalog_card("OO 카** 클래식 핸드 앤 네일크림 100ml 1개")
     track_b()
     track_b_attr()
     track_c()
