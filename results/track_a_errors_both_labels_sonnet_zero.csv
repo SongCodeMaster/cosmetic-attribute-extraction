@@ -1,0 +1,10 @@
+﻿product,pred,gold
+OO 베이비 파우더 100g 1개,"{'purpose': None, 'form': '파우더', 'volume_value': 100, 'volume_unit': 'g', 'quantity': 1}","{'purpose': '바디', 'form': '파우더', 'volume_value': 100, 'volume_unit': 'g', 'quantity': 1}"
+OO 스킨로션 200ml,"{'purpose': None, 'form': '로션에멀젼', 'volume_value': 200, 'volume_unit': 'ml', 'quantity': None}","{'purpose': '올인원', 'form': '로션에멀젼', 'volume_value': 200, 'volume_unit': 'ml', 'quantity': None}"
+OO 스킨밀크 200ml,"{'purpose': None, 'form': '로션에멀젼', 'volume_value': 200, 'volume_unit': 'ml', 'quantity': None}","{'purpose': '올인원', 'form': '로션에멀젼', 'volume_value': 200, 'volume_unit': 'ml', 'quantity': None}"
+OO 시** 퍼펙트 휩 150ml 4개,"{'purpose': None, 'form': None, 'volume_value': 150, 'volume_unit': 'ml', 'quantity': 4}","{'purpose': '클렌징', 'form': '폼', 'volume_value': 150, 'volume_unit': 'ml', 'quantity': 4}"
+OO 아** 옴므 올인원 플루이드,"{'purpose': '올인원', 'form': None, 'volume_value': None, 'volume_unit': None, 'quantity': None}","{'purpose': '올인원', 'form': '로션에멀젼', 'volume_value': None, 'volume_unit': None, 'quantity': None}"
+OO 이** 모공 폼 300ml 1개,"{'purpose': None, 'form': '폼', 'volume_value': 300, 'volume_unit': 'ml', 'quantity': 1}","{'purpose': '클렌징', 'form': '폼', 'volume_value': 300, 'volume_unit': 'ml', 'quantity': 1}"
+OO 크** 폼 솝 그린 플로럴향 4000ml 1개,"{'purpose': None, 'form': '폼', 'volume_value': 4000, 'volume_unit': 'ml', 'quantity': 1}","{'purpose': '핸드', 'form': '폼', 'volume_value': 4000, 'volume_unit': 'ml', 'quantity': 1}"
+OO 클리닉 크린겔 500ml 1개,"{'purpose': None, 'form': '젤', 'volume_value': 500, 'volume_unit': 'ml', 'quantity': 1}","{'purpose': '손소독', 'form': '젤', 'volume_value': 500, 'volume_unit': 'ml', 'quantity': 1}"
+OO 퍼** 스킨밀크 에센스 1000ml,"{'purpose': None, 'form': '에센스', 'volume_value': 1000, 'volume_unit': 'ml', 'quantity': None}","{'purpose': '올인원', 'form': '에센스', 'volume_value': 1000, 'volume_unit': 'ml', 'quantity': None}"

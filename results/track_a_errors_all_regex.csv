@@ -1,0 +1,13 @@
+﻿product,pred,gold
+OO 맨 룰** 스킨 클리어 올인원,"{'purpose': '올인원', 'form': '토너', 'volume_value': None, 'volume_unit': None, 'quantity': None}","{'purpose': '올인원', 'form': None, 'volume_value': None, 'volume_unit': None, 'quantity': None}"
+OO 베이비 파우더 100g 1개,"{'purpose': '베이스메이크업', 'form': '파우더', 'volume_value': 100, 'volume_unit': 'g', 'quantity': 1}","{'purpose': '바디', 'form': '파우더', 'volume_value': 100, 'volume_unit': 'g', 'quantity': 1}"
+OO 스킨로션 200ml,"{'purpose': None, 'form': '로션에멀젼', 'volume_value': 200, 'volume_unit': 'ml', 'quantity': None}","{'purpose': '올인원', 'form': '로션에멀젼', 'volume_value': 200, 'volume_unit': 'ml', 'quantity': None}"
+OO 스킨밀크 200ml,"{'purpose': None, 'form': '로션에멀젼', 'volume_value': 200, 'volume_unit': 'ml', 'quantity': None}","{'purpose': '올인원', 'form': '로션에멀젼', 'volume_value': 200, 'volume_unit': 'ml', 'quantity': None}"
+OO 아* *폼 핸드솝 순 파우더향 리필 450ml 3개,"{'purpose': '핸드', 'form': '파우더', 'volume_value': 450, 'volume_unit': 'ml', 'quantity': 3}","{'purpose': '핸드', 'form': '폼', 'volume_value': 450, 'volume_unit': 'ml', 'quantity': 3}"
+OO 아** 폼 핸드솝 파우더향 4500ml 1개,"{'purpose': '핸드', 'form': '파우더', 'volume_value': 4500, 'volume_unit': 'ml', 'quantity': 1}","{'purpose': '핸드', 'form': '폼', 'volume_value': 4500, 'volume_unit': 'ml', 'quantity': 1}"
+OO 온** 모이스처라이저,"{'purpose': None, 'form': '로션에멀젼', 'volume_value': None, 'volume_unit': None, 'quantity': None}","{'purpose': None, 'form': None, 'volume_value': None, 'volume_unit': None, 'quantity': None}"
+OO 올인원 스킨컨디셔너 60g,"{'purpose': '올인원', 'form': '토너', 'volume_value': 60, 'volume_unit': 'g', 'quantity': None}","{'purpose': '올인원', 'form': None, 'volume_value': 60, 'volume_unit': 'g', 'quantity': None}"
+OO 옴므 에센스 인 에멀젼 110ml,"{'purpose': None, 'form': '에센스', 'volume_value': 110, 'volume_unit': 'ml', 'quantity': None}","{'purpose': None, 'form': '로션에멀젼', 'volume_value': 110, 'volume_unit': 'ml', 'quantity': None}"
+OO 이** 포 맨 쉐이빙&클렌징폼 150ml 2개,"{'purpose': '쉐이빙', 'form': '폼', 'volume_value': 150, 'volume_unit': 'ml', 'quantity': 2}","{'purpose': '올인원', 'form': '폼', 'volume_value': 150, 'volume_unit': 'ml', 'quantity': 2}"
+OO 퍼** 스킨밀크 에센스 1000ml,"{'purpose': None, 'form': '에센스', 'volume_value': 1000, 'volume_unit': 'ml', 'quantity': None}","{'purpose': '올인원', 'form': '에센스', 'volume_value': 1000, 'volume_unit': 'ml', 'quantity': None}"
+OO 해** 버블 핸드워시 250ml 1개,"{'purpose': '핸드', 'form': None, 'volume_value': 250, 'volume_unit': 'ml', 'quantity': 1}","{'purpose': '핸드', 'form': '폼', 'volume_value': 250, 'volume_unit': 'ml', 'quantity': 1}"

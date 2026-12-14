@@ -14,16 +14,27 @@ class FakeClient:
 
 
 def test_llm_title_normalizes_and_counts_cost():
-    c = FakeClient({"product_type": "향수", "volume_value": 125, "volume_unit": "ML", "quantity": None})
+    c = FakeClient({"purpose": "향수", "form": None, "volume_value": 125, "volume_unit": "ML", "quantity": None})
     x = LLMTitleExtractor(c, name="haiku_zero")
     out = x.extract("OO 쿨 워터 맨 EDT 125ml")
-    assert out == {"product_type": "향수", "volume_value": 125, "volume_unit": "ml", "quantity": None}
+    assert out == {"purpose": "향수", "form": None, "volume_value": 125, "volume_unit": "ml", "quantity": None}
     assert x.cost == 0.001
 
 
-def test_llm_title_rejects_unknown_type():
-    c = FakeClient({"product_type": "모자", "volume_value": None, "volume_unit": None, "quantity": None})
-    assert LLMTitleExtractor(c, name="h").extract("x")["product_type"] is None
+def test_llm_title_rejects_unknown_labels():
+    c = FakeClient({"purpose": "모자", "form": "가루", "volume_value": None, "volume_unit": None, "quantity": None})
+    out = LLMTitleExtractor(c, name="h").extract("x")
+    assert out["purpose"] is None and out["form"] is None
+
+
+def test_schema_and_prompt_have_both_labels():
+    c = FakeClient({})
+    LLMTitleExtractor(c, name="h").extract("x")
+    system, _, key, schema = c.last
+    assert set(schema["required"]) == {"purpose", "form", "volume_value", "volume_unit", "quantity"}
+    assert "에센스" in schema["properties"]["form"]["anyOf"][0]["enum"]
+    assert "용도" in system and "제형" in system
+    assert "|a2|" in key
 
 
 def test_few_shot_in_prompt():

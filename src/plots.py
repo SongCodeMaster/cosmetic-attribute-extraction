@@ -32,19 +32,19 @@ def style(ax, title):
     ax.tick_params(colors=MUTED)
 
 
-def track_a(name="track_a.csv", out="track_a.png"):
-    rs = rows(name)
+def track_a(name="track_a.csv", out="track_a.png", subset="both_labels"):
+    rs = [r for r in rows(name) if r.get("subset", subset) == subset]
     if not rs:
         return
-    fields = ["product_type", "volume_value", "volume_unit", "quantity"]
+    fields = ["purpose", "form", "volume_value", "volume_unit", "quantity"]
     fig, ax = plt.subplots(figsize=(8, 4))
     w = 0.8 / len(rs)
     for i, r in enumerate(rs):
-        ax.bar([j + i * w for j in range(4)], [float(r[f"f1_{f}"]) for f in fields], w, label=r["method"])
-    ax.set_xticks([j + 0.4 - w / 2 for j in range(4)], fields)
+        ax.bar([j + i * w for j in range(len(fields))], [float(r[f"f1_{f}"]) for f in fields], w, label=r["method"])
+    ax.set_xticks([j + 0.4 - w / 2 for j in range(len(fields))], fields)
     ax.set_ylim(0, 1.05)
-    ax.legend(frameon=False, fontsize=8)
-    style(ax, "트랙 A: 상품명 필드별 F1")
+    ax.legend(frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=4)
+    style(ax, "트랙 A: 용도·제형이 둘 다 있는 상품명 89개, 필드별 F1")
     fig.tight_layout()
     fig.savefig(FIG / out, dpi=200)
 
@@ -101,7 +101,6 @@ def track_c():
 if __name__ == "__main__":
     FIG.mkdir(parents=True, exist_ok=True)
     track_a()
-    track_a("track_a_provisional.csv", "track_a_provisional.png")
     track_b()
     track_b_attr()
     track_c()

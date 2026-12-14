@@ -4,7 +4,7 @@ schema_path: schema/schema_v1.json
 cache_dir: cache
 results_dir: results
 seed: 42
-budget_usd: 4.5            # 누적 비용이 넘으면 LLM 호출 중단
+budget_usd: 4.6            # 누적 비용이 넘으면 LLM 호출 중단
 
 models:
   small: claude-haiku-5-5
